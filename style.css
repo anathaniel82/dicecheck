@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    color: #ffffff;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 1.2em;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.dice-button {
+    width: 100px;
+    height: 100px;
+    font-size: 2.5em;
+    font-weight: bold;
+    border: 3px solid #ffffff;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.dice-button:hover {
+    background-color: #333333;
+    transform: scale(1.05);
+}
+
+.dice-button:active {
+    transform: scale(0.95);
+    background-color: #4a4a4a;
+}
+
+.total-display {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.5em;
+}
+
+.total-display span {
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.reset-button {
+    padding: 10px 30px;
+    font-size: 1em;
+    font-weight: bold;
+    border: 2px solid #ff5722;
+    background-color: #1a1a1a;
+    color: #ff5722;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.reset-button:hover {
+    background-color: #ff5722;
+    color: #000000;
+    transform: scale(1.05);
+}
+
+.reset-button:active {
+    transform: scale(0.95);
+}
+
+.save-button {
+    padding: 10px 30px;
+    font-size: 1em;
+    font-weight: bold;
+    border: 2px solid #4CAF50;
+    background-color: #1a1a1a;
+    color: #4CAF50;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.save-button:hover {
+    background-color: #4CAF50;
+    color: #000000;
+    transform: scale(1.05);
+}
+
+.save-button:active {
+    transform: scale(0.95);
+}
+
+.chart-container {
+    background-color: #1a1a1a;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.bar-chart {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 200px;
+    gap: 15px;
+}
+
+.bar-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1;
+    max-width: 150px;
+    height: 100%;
+}
+
+.bar-label {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.bar {
+    width: 100%;
+    background-color: #4CAF50;
+    min-height: 10px;
+    height: 0;
+    border-radius: 5px 5px 0 0;
+    transition: height 0.3s ease;
+    position: relative;
+}
+
+.bar-value {
+    margin-top: 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.stats-grid {
+    background-color: #1a1a1a;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.stat-item {
+    background-color: #2a2a2a;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    padding: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-label {
+    font-size: 0.85em;
+    margin-bottom: 5px;
+    color: #cccccc;
+}
+
+.stat-value {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #4CAF50;
+}
+
+.stat-deviation {
+    font-size: 0.75em;
+    color: #ff9800;
+}
+
+.stat-item.high-deviation {
+    border-color: #ff5722;
+    background-color: #3a1a1a;
+}
+
+.stat-item.medium-deviation {
+    border-color: #ff9800;
+    background-color: #3a2a1a;
+}
+
+.stat-item.low-deviation {
+    border-color: #4CAF50;
+    background-color: #1a3a1a;
+}
+
+@media (max-width: 768px) {
+    .buttons-container {
+        gap: 15px;
+    }
+    
+    .dice-button {
+        width: 80px;
+        height: 80px;
+        font-size: 2em;
+    }
+    
+    .bar-chart {
+        height: 150px;
+        gap: 10px;
+    }
+    
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+

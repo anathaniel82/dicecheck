@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Check - Button Press Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dice Check</h1>
+        
+        <div class="buttons-container">
+            <button class="dice-button" data-number="1" id="btn-1">1</button>
+            <button class="dice-button" data-number="2" id="btn-2">2</button>
+            <button class="dice-button" data-number="3" id="btn-3">3</button>
+            <button class="dice-button" data-number="4" id="btn-4">4</button>
+            <button class="dice-button" data-number="5" id="btn-5">5</button>
+            <button class="dice-button" data-number="6" id="btn-6">6</button>
+        </div>
+
+        <div class="total-display">
+            <p>Total Throws: <span id="total-count">0</span></p>
+            <div class="button-group">
+                <button class="reset-button" id="reset-btn">Reset</button>
+                <button class="save-button" id="save-btn">Save Results</button>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <h2>Press Count Chart</h2>
+            <div class="bar-chart" id="bar-chart">
+                <div class="bar-wrapper" data-number="1">
+                    <div class="bar-label">1</div>
+                    <div class="bar" id="bar-1"></div>
+                    <div class="bar-value" id="value-1">0</div>
+                </div>
+                <div class="bar-wrapper" data-number="2">
+                    <div class="bar-label">2</div>
+                    <div class="bar" id="bar-2"></div>
+                    <div class="bar-value" id="value-2">0</div>
+                </div>
+                <div class="bar-wrapper" data-number="3">
+                    <div class="bar-label">3</div>
+                    <div class="bar" id="bar-3"></div>
+                    <div class="bar-value" id="value-3">0</div>
+                </div>
+                <div class="bar-wrapper" data-number="4">
+                    <div class="bar-label">4</div>
+                    <div class="bar" id="bar-4"></div>
+                    <div class="bar-value" id="value-4">0</div>
+                </div>
+                <div class="bar-wrapper" data-number="5">
+                    <div class="bar-label">5</div>
+                    <div class="bar" id="bar-5"></div>
+                    <div class="bar-value" id="value-5">0</div>
+                </div>
+                <div class="bar-wrapper" data-number="6">
+                    <div class="bar-label">6</div>
+                    <div class="bar" id="bar-6"></div>
+                    <div class="bar-value" id="value-6">0</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <h2>Probability Analysis (t<sub>n</sub>/N)</h2>
+            <div class="grid-container" id="stats-grid">
+                <div class="stat-item" id="stat-1">
+                    <div class="stat-label">t<sub>1</sub>/N</div>
+                    <div class="stat-value" id="prob-1">0.0000</div>
+                    <div class="stat-deviation" id="dev-1">Deviation: 0.0000</div>
+                </div>
+                <div class="stat-item" id="stat-2">
+                    <div class="stat-label">t<sub>2</sub>/N</div>
+                    <div class="stat-value" id="prob-2">0.0000</div>
+                    <div class="stat-deviation" id="dev-2">Deviation: 0.0000</div>
+                </div>
+                <div class="stat-item" id="stat-3">
+                    <div class="stat-label">t<sub>3</sub>/N</div>
+                    <div class="stat-value" id="prob-3">0.0000</div>
+                    <div class="stat-deviation" id="dev-3">Deviation: 0.0000</div>
+                </div>
+                <div class="stat-item" id="stat-4">
+                    <div class="stat-label">t<sub>4</sub>/N</div>
+                    <div class="stat-value" id="prob-4">0.0000</div>
+                    <div class="stat-deviation" id="dev-4">Deviation: 0.0000</div>
+                </div>
+                <div class="stat-item" id="stat-5">
+                    <div class="stat-label">t<sub>5</sub>/N</div>
+                    <div class="stat-value" id="prob-5">0.0000</div>
+                    <div class="stat-deviation" id="dev-5">Deviation: 0.0000</div>
+                </div>
+                <div class="stat-item" id="stat-6">
+                    <div class="stat-label">t<sub>6</sub>/N</div>
+                    <div class="stat-value" id="prob-6">0.0000</div>
+                    <div class="stat-deviation" id="dev-6">Deviation: 0.0000</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
